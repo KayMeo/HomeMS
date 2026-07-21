@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HomeMS.API/HomeMS.API.csproj" />
+  <Project Path="HomeMS.Application/HomeMS.Application.csproj" />
+  <Project Path="HomeMS.Domain/HomeMS.Domain.csproj" />
+  <Project Path="HomeMS.Infrastructure/HomeMS.Infrastructure.csproj" />
+</Solution>

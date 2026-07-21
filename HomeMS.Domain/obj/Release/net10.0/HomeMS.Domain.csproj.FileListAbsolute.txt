@@ -1,0 +1,11 @@
+C:\HomeMS\HomeMS.Domain\bin\Release\net10.0\HomeMS.Domain.deps.json
+C:\HomeMS\HomeMS.Domain\bin\Release\net10.0\HomeMS.Domain.dll
+C:\HomeMS\HomeMS.Domain\bin\Release\net10.0\HomeMS.Domain.pdb
+C:\HomeMS\HomeMS.Domain\obj\Release\net10.0\HomeMS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\HomeMS\HomeMS.Domain\obj\Release\net10.0\HomeMS.Domain.AssemblyInfoInputs.cache
+C:\HomeMS\HomeMS.Domain\obj\Release\net10.0\HomeMS.Domain.AssemblyInfo.cs
+C:\HomeMS\HomeMS.Domain\obj\Release\net10.0\HomeMS.Domain.csproj.CoreCompileInputs.cache
+C:\HomeMS\HomeMS.Domain\obj\Release\net10.0\HomeMS.Domain.dll
+C:\HomeMS\HomeMS.Domain\obj\Release\net10.0\refint\HomeMS.Domain.dll
+C:\HomeMS\HomeMS.Domain\obj\Release\net10.0\HomeMS.Domain.pdb
+C:\HomeMS\HomeMS.Domain\obj\Release\net10.0\ref\HomeMS.Domain.dll

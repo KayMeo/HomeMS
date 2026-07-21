@@ -1,0 +1,26 @@
+### STEP 1: TEST USER REGISTRATION
+POST http://localhost:5096/api/auth/register
+Content-Type: application/json
+
+{
+    "name": "Nguyen Van A",
+    "email": "owner@homems.com",
+    "password": "SuperSecurePassword123!",
+    "cccd": "001206000123",
+    "phone": "0912345678",
+    "dob": "1995-05-15T00:00:00Z"
+}
+
+### Expected Response: 200 OK {"message": "User registered successfully!"}
+
+
+### STEP 2: TEST LOGIN
+POST http://localhost:5096/api/auth/login
+Content-Type: application/json
+
+{
+    "email": "owner@homems.com",
+    "password": "SuperSecurePassword123!"
+}
+
+### Expected Response: 200 OK
